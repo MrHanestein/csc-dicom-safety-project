@@ -1,8 +1,8 @@
-\# Clinical Imaging Research Pipeline
+# Clinical Imaging Research Pipeline
 
 
 
-\## Purpose
+## Purpose
 
 
 
@@ -10,11 +10,11 @@ This is an educational software engineering project investigating reproducible, 
 
 
 
-\## Intended use
+## Intended use
 
 
 
-\*\*CAUTION\*\*: This prototype is not for clinical use, clinical decision-making or unrestricted release of patient information.
+**CAUTION**: This prototype is not for clinical use, clinical decision-making or unrestricted release of patient information.
 
 
 
@@ -22,7 +22,7 @@ Development and evaluation are restricted to synthetic data and appropriately au
 
 
 
-\## Development environment
+## Development environment
 
 
 
@@ -30,27 +30,27 @@ Python 3.12, Git and an isolated Python virtual environment.
 
 
 
-\## Project objectives
+## Project objectives
 
 
 
-\- Standards-informed DICOM processing
+1. Standards-informed DICOM processing
 
-\- Independent verification and validation
+2. Independent verification and validation
 
-\- Auditable processing and provenance
+3. Auditable processing and provenance
 
-\- Imaging-server integration
+4. Imaging-server integration
 
-\- Reproducible deployment
+5. Reproducible deployment
 
-\- Clinical risk management
+6. Clinical risk management
 
-\- Scientific evaluation of detection methods
+7. Scientific evaluation of detection methods
 
 
 
-\## Current status
+## Current status
 
 
 

@@ -1,5 +1,3 @@
-Step 06 — Prevent accidental data publication
-Create the file .gitignore in your project root using your code editor.
 
 .venv/
 __pycache__/
